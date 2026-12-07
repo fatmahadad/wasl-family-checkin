@@ -1,0 +1,19 @@
+name: wasl_family_checkin
+description: A family check-in tracker that remembers how often you mean to call each person and who is overdue.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
