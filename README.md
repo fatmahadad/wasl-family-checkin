@@ -1,5 +1,7 @@
 # Wasl — وصل
 
+![wasl-family-checkin screenshot](screenshot.png)
+
 A family check-in tracker that remembers how often you mean to contact each person and shows who is overdue.
 
 - **Tech:** Flutter, Dart
